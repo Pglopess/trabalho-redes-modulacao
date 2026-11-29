@@ -58,3 +58,18 @@ def test_qpsk_completa_bits_impares():
     bits = [1, 0, 1]
     recebidos, _, _ = transmitir(bits, "qpsk", ebn0_db=40)
     assert recebidos == bits
+
+
+def test_bits_por_simbolo_coerente():
+    """Quantidade de símbolos gerados = bits / bits_por_simbolo, em todos os esquemas."""
+    bits = bits_aleatorios(400)
+    for nome, esquema in ESQUEMAS.items():
+        simbolos = esquema["codificar"](bits)
+        assert len(simbolos) * esquema["bits_por_simbolo"] == len(bits), nome
+
+
+def test_conversao_snr():
+    from src.metricas import ebn0_para_snr
+    assert ebn0_para_snr(10, 1) == 10
+    assert abs(ebn0_para_snr(10, 4) - 16.02) < 0.01      # 16-QAM: +6 dB
+    assert abs(ebn0_para_snr(10, 0.5) - 6.99) < 0.01     # Manchester: -3 dB

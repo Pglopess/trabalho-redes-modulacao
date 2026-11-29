@@ -9,7 +9,7 @@ import config
 from src.canal import canal_awgn, canal_rajada
 from src.esquemas import ESQUEMAS
 from src.fonte import bits_aleatorios
-from src.metricas import contar_erros
+from src.metricas import contar_erros, ebn0_para_snr
 
 
 def transmitir(bits, nome_esquema, ebn0_db, tipo_canal="awgn"):
@@ -20,9 +20,10 @@ def transmitir(bits, nome_esquema, ebn0_db, tipo_canal="awgn"):
     esquema = ESQUEMAS[nome_esquema]
 
     # Completa com zeros se a quantidade de bits não fechar um símbolo inteiro
+    # (ex.: QPSK precisa de número par de bits).
     quantidade_original = len(bits)
     bits = list(bits)
-    while len(bits) % esquema["bits_por_simbolo"] != 0:
+    while len(bits) % esquema["bits_por_grupo"] != 0:
         bits.append(0)
 
     enviados = esquema["codificar"](bits)
@@ -64,18 +65,22 @@ def executar_experimento(nome_experimento):
     linhas = []
     for nome_esquema in experimento["esquemas"]:
         teoria = ESQUEMAS[nome_esquema]["teoria"]
+        bits_por_simbolo = ESQUEMAS[nome_esquema]["bits_por_simbolo"]
         for ebn0_db in config.EBN0_DB:
             erros, total_bits = simular_ponto(nome_esquema, ebn0_db, tipo_canal)
             ber = erros / total_bits
             ber_teorica = teoria(ebn0_db)
-            logging.info("%-10s | canal=%-6s | Eb/N0=%2d dB | bits=%7d | erros=%5d | "
-                         "BER=%.3e | teórica AWGN=%.3e",
-                         nome_esquema, tipo_canal, ebn0_db, total_bits, erros, ber, ber_teorica)
+            snr_db = ebn0_para_snr(ebn0_db, bits_por_simbolo)
+            logging.info("%-10s | canal=%-6s | Eb/N0=%2d dB | SNR=%5.1f dB | bits=%7d | "
+                         "erros=%5d | BER=%.3e | teórica AWGN=%.3e",
+                         nome_esquema, tipo_canal, ebn0_db, snr_db, total_bits, erros,
+                         ber, ber_teorica)
             linhas.append({
                 "experimento": nome_experimento,
                 "esquema": nome_esquema,
                 "canal": tipo_canal,
                 "ebn0_db": ebn0_db,
+                "snr_db": round(snr_db, 2),
                 "bits": total_bits,
                 "erros": erros,
                 "ber_simulada": ber,

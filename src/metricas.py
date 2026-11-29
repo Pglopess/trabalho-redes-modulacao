@@ -26,7 +26,7 @@ def db_para_linear(valor_db):
     return 10 ** (valor_db / 10)
 
 
-# curvas teóricas
+# ---------------------------------------------------------------- curvas teóricas
 
 def teoria_antipodal(ebn0_db):
     """NRZ polar, Manchester, BPSK e QPSK (Gray): Pb = Q(raiz(2 Eb/N0))."""
@@ -45,3 +45,16 @@ def teoria_ami(ebn0_db):
 def teoria_16qam(ebn0_db):
     """16-QAM com Gray (aproximação): Pb ~ 3/4 Q(raiz(4/5 Eb/N0))."""
     return 0.75 * funcao_q(math.sqrt(0.8 * db_para_linear(ebn0_db)))
+
+
+# ---------------------------------------------------------------- Eb/N0 <-> SNR
+
+def ebn0_para_snr(ebn0_db, bits_por_simbolo):
+    """
+    SNR por símbolo (Es/N0) a partir de Eb/N0.
+    Cada símbolo carrega 'bits_por_simbolo' bits, então Es = Eb * bits_por_simbolo:
+        SNR(dB) = Eb/N0(dB) + 10*log10(bits_por_simbolo)
+    Ex.: 16-QAM (4 bits/símbolo): SNR = Eb/N0 + 6 dB
+         Manchester (0,5 bit/símbolo): SNR = Eb/N0 - 3 dB
+    """
+    return ebn0_db + 10 * math.log10(bits_por_simbolo)

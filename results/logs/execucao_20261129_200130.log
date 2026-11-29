@@ -1,0 +1,214 @@
+20:01:30 | === Experimento 'linha': Codificação de linha (banda base) - canal AWGN ===
+20:01:31 | nrz        | canal=awgn   | Eb/N0= 0 dB | SNR=  0.0 dB | bits= 200000 | erros=15614 | BER=7.807e-02 | teórica AWGN=7.865e-02
+20:01:31 | nrz        | canal=awgn   | Eb/N0= 1 dB | SNR=  1.0 dB | bits= 200000 | erros=11290 | BER=5.645e-02 | teórica AWGN=5.628e-02
+20:01:32 | nrz        | canal=awgn   | Eb/N0= 2 dB | SNR=  2.0 dB | bits= 200000 | erros= 7507 | BER=3.753e-02 | teórica AWGN=3.751e-02
+20:01:32 | nrz        | canal=awgn   | Eb/N0= 3 dB | SNR=  3.0 dB | bits= 200000 | erros= 4567 | BER=2.284e-02 | teórica AWGN=2.288e-02
+20:01:32 | nrz        | canal=awgn   | Eb/N0= 4 dB | SNR=  4.0 dB | bits= 200000 | erros= 2495 | BER=1.247e-02 | teórica AWGN=1.250e-02
+20:01:33 | nrz        | canal=awgn   | Eb/N0= 5 dB | SNR=  5.0 dB | bits= 200000 | erros= 1230 | BER=6.150e-03 | teórica AWGN=5.954e-03
+20:01:33 | nrz        | canal=awgn   | Eb/N0= 6 dB | SNR=  6.0 dB | bits= 200000 | erros=  465 | BER=2.325e-03 | teórica AWGN=2.388e-03
+20:01:34 | nrz        | canal=awgn   | Eb/N0= 7 dB | SNR=  7.0 dB | bits= 200000 | erros=  154 | BER=7.700e-04 | teórica AWGN=7.727e-04
+20:01:35 | nrz        | canal=awgn   | Eb/N0= 8 dB | SNR=  8.0 dB | bits= 560000 | erros=  102 | BER=1.821e-04 | teórica AWGN=1.909e-04
+20:01:40 | nrz        | canal=awgn   | Eb/N0= 9 dB | SNR=  9.0 dB | bits=1000000 | erros=   40 | BER=4.000e-05 | teórica AWGN=3.363e-05
+20:01:44 | nrz        | canal=awgn   | Eb/N0=10 dB | SNR= 10.0 dB | bits=1000000 | erros=    2 | BER=2.000e-06 | teórica AWGN=3.872e-06
+20:01:47 | nrz        | canal=awgn   | Eb/N0=11 dB | SNR= 11.0 dB | bits=1000000 | erros=    0 | BER=0.000e+00 | teórica AWGN=2.613e-07
+20:01:49 | nrz        | canal=awgn   | Eb/N0=12 dB | SNR= 12.0 dB | bits=1000000 | erros=    0 | BER=0.000e+00 | teórica AWGN=9.006e-09
+20:01:50 | manchester | canal=awgn   | Eb/N0= 0 dB | SNR= -3.0 dB | bits= 200000 | erros=15598 | BER=7.799e-02 | teórica AWGN=7.865e-02
+20:01:51 | manchester | canal=awgn   | Eb/N0= 1 dB | SNR= -2.0 dB | bits= 200000 | erros=11236 | BER=5.618e-02 | teórica AWGN=5.628e-02
+20:01:52 | manchester | canal=awgn   | Eb/N0= 2 dB | SNR= -1.0 dB | bits= 200000 | erros= 7504 | BER=3.752e-02 | teórica AWGN=3.751e-02
+20:01:53 | manchester | canal=awgn   | Eb/N0= 3 dB | SNR= -0.0 dB | bits= 200000 | erros= 4475 | BER=2.237e-02 | teórica AWGN=2.288e-02
+20:01:54 | manchester | canal=awgn   | Eb/N0= 4 dB | SNR=  1.0 dB | bits= 200000 | erros= 2462 | BER=1.231e-02 | teórica AWGN=1.250e-02
+20:01:55 | manchester | canal=awgn   | Eb/N0= 5 dB | SNR=  2.0 dB | bits= 200000 | erros= 1198 | BER=5.990e-03 | teórica AWGN=5.954e-03
+20:01:56 | manchester | canal=awgn   | Eb/N0= 6 dB | SNR=  3.0 dB | bits= 200000 | erros=  478 | BER=2.390e-03 | teórica AWGN=2.388e-03
+20:01:57 | manchester | canal=awgn   | Eb/N0= 7 dB | SNR=  4.0 dB | bits= 200000 | erros=  165 | BER=8.250e-04 | teórica AWGN=7.727e-04
+20:01:59 | manchester | canal=awgn   | Eb/N0= 8 dB | SNR=  5.0 dB | bits= 550000 | erros=  103 | BER=1.873e-04 | teórica AWGN=1.909e-04
+20:02:03 | manchester | canal=awgn   | Eb/N0= 9 dB | SNR=  6.0 dB | bits=1000000 | erros=   33 | BER=3.300e-05 | teórica AWGN=3.363e-05
+20:02:06 | manchester | canal=awgn   | Eb/N0=10 dB | SNR=  7.0 dB | bits=1000000 | erros=    1 | BER=1.000e-06 | teórica AWGN=3.872e-06
+20:02:09 | manchester | canal=awgn   | Eb/N0=11 dB | SNR=  8.0 dB | bits=1000000 | erros=    0 | BER=0.000e+00 | teórica AWGN=2.613e-07
+20:02:14 | manchester | canal=awgn   | Eb/N0=12 dB | SNR=  9.0 dB | bits=1000000 | erros=    0 | BER=0.000e+00 | teórica AWGN=9.006e-09
+20:02:15 | ami        | canal=awgn   | Eb/N0= 0 dB | SNR=  0.0 dB | bits= 200000 | erros=47462 | BER=2.373e-01 | teórica AWGN=2.380e-01
+20:02:16 | ami        | canal=awgn   | Eb/N0= 1 dB | SNR=  1.0 dB | bits= 200000 | erros=38825 | BER=1.941e-01 | teórica AWGN=1.964e-01
+20:02:16 | ami        | canal=awgn   | Eb/N0= 2 dB | SNR=  2.0 dB | bits= 200000 | erros=30859 | BER=1.543e-01 | teórica AWGN=1.560e-01
+20:02:16 | ami        | canal=awgn   | Eb/N0= 3 dB | SNR=  3.0 dB | bits= 200000 | erros=23518 | BER=1.176e-01 | teórica AWGN=1.183e-01
+20:02:17 | ami        | canal=awgn   | Eb/N0= 4 dB | SNR=  4.0 dB | bits= 200000 | erros=17172 | BER=8.586e-02 | teórica AWGN=8.474e-02
+20:02:18 | ami        | canal=awgn   | Eb/N0= 5 dB | SNR=  5.0 dB | bits= 200000 | erros=11403 | BER=5.702e-02 | teórica AWGN=5.652e-02
+20:02:18 | ami        | canal=awgn   | Eb/N0= 6 dB | SNR=  6.0 dB | bits= 200000 | erros= 7007 | BER=3.503e-02 | teórica AWGN=3.451e-02
+20:02:19 | ami        | canal=awgn   | Eb/N0= 7 dB | SNR=  7.0 dB | bits= 200000 | erros= 3804 | BER=1.902e-02 | teórica AWGN=1.888e-02
+20:02:20 | ami        | canal=awgn   | Eb/N0= 8 dB | SNR=  8.0 dB | bits= 200000 | erros= 1803 | BER=9.015e-03 | teórica AWGN=9.007e-03
+20:02:21 | ami        | canal=awgn   | Eb/N0= 9 dB | SNR=  9.0 dB | bits= 200000 | erros=  713 | BER=3.565e-03 | teórica AWGN=3.620e-03
+20:02:21 | ami        | canal=awgn   | Eb/N0=10 dB | SNR= 10.0 dB | bits= 200000 | erros=  221 | BER=1.105e-03 | teórica AWGN=1.174e-03
+20:02:22 | ami        | canal=awgn   | Eb/N0=11 dB | SNR= 11.0 dB | bits= 390000 | erros=  100 | BER=2.564e-04 | teórica AWGN=2.910e-04
+20:02:25 | ami        | canal=awgn   | Eb/N0=12 dB | SNR= 12.0 dB | bits=1000000 | erros=   61 | BER=6.100e-05 | teórica AWGN=5.145e-05
+20:02:25 | Resultados salvos em C:\Users\pglop\Documents\trabalho-redes-modulacao\results\csv\ber_linha.csv
+20:02:25 | === Experimento 'modulacao': Modulações digitais - canal AWGN ===
+20:02:25 | bpsk       | canal=awgn   | Eb/N0= 0 dB | SNR=  0.0 dB | bits= 200000 | erros=15651 | BER=7.826e-02 | teórica AWGN=7.865e-02
+20:02:26 | bpsk       | canal=awgn   | Eb/N0= 1 dB | SNR=  1.0 dB | bits= 200000 | erros=11253 | BER=5.627e-02 | teórica AWGN=5.628e-02
+20:02:28 | bpsk       | canal=awgn   | Eb/N0= 2 dB | SNR=  2.0 dB | bits= 200000 | erros= 7459 | BER=3.730e-02 | teórica AWGN=3.751e-02
+20:02:29 | bpsk       | canal=awgn   | Eb/N0= 3 dB | SNR=  3.0 dB | bits= 200000 | erros= 4594 | BER=2.297e-02 | teórica AWGN=2.288e-02
+20:02:30 | bpsk       | canal=awgn   | Eb/N0= 4 dB | SNR=  4.0 dB | bits= 200000 | erros= 2530 | BER=1.265e-02 | teórica AWGN=1.250e-02
+20:02:31 | bpsk       | canal=awgn   | Eb/N0= 5 dB | SNR=  5.0 dB | bits= 200000 | erros= 1197 | BER=5.985e-03 | teórica AWGN=5.954e-03
+20:02:32 | bpsk       | canal=awgn   | Eb/N0= 6 dB | SNR=  6.0 dB | bits= 200000 | erros=  476 | BER=2.380e-03 | teórica AWGN=2.388e-03
+20:02:33 | bpsk       | canal=awgn   | Eb/N0= 7 dB | SNR=  7.0 dB | bits= 200000 | erros=  158 | BER=7.900e-04 | teórica AWGN=7.727e-04
+20:02:35 | bpsk       | canal=awgn   | Eb/N0= 8 dB | SNR=  8.0 dB | bits= 520000 | erros=  102 | BER=1.962e-04 | teórica AWGN=1.909e-04
+20:02:39 | bpsk       | canal=awgn   | Eb/N0= 9 dB | SNR=  9.0 dB | bits=1000000 | erros=   30 | BER=3.000e-05 | teórica AWGN=3.363e-05
+20:02:43 | bpsk       | canal=awgn   | Eb/N0=10 dB | SNR= 10.0 dB | bits=1000000 | erros=    2 | BER=2.000e-06 | teórica AWGN=3.872e-06
+20:02:49 | bpsk       | canal=awgn   | Eb/N0=11 dB | SNR= 11.0 dB | bits=1000000 | erros=    0 | BER=0.000e+00 | teórica AWGN=2.613e-07
+20:02:53 | bpsk       | canal=awgn   | Eb/N0=12 dB | SNR= 12.0 dB | bits=1000000 | erros=    0 | BER=0.000e+00 | teórica AWGN=9.006e-09
+20:02:53 | qpsk       | canal=awgn   | Eb/N0= 0 dB | SNR=  3.0 dB | bits= 200000 | erros=15851 | BER=7.926e-02 | teórica AWGN=7.865e-02
+20:02:54 | qpsk       | canal=awgn   | Eb/N0= 1 dB | SNR=  4.0 dB | bits= 200000 | erros=11177 | BER=5.588e-02 | teórica AWGN=5.628e-02
+20:02:55 | qpsk       | canal=awgn   | Eb/N0= 2 dB | SNR=  5.0 dB | bits= 200000 | erros= 7567 | BER=3.784e-02 | teórica AWGN=3.751e-02
+20:02:55 | qpsk       | canal=awgn   | Eb/N0= 3 dB | SNR=  6.0 dB | bits= 200000 | erros= 4636 | BER=2.318e-02 | teórica AWGN=2.288e-02
+20:02:56 | qpsk       | canal=awgn   | Eb/N0= 4 dB | SNR=  7.0 dB | bits= 200000 | erros= 2584 | BER=1.292e-02 | teórica AWGN=1.250e-02
+20:02:56 | qpsk       | canal=awgn   | Eb/N0= 5 dB | SNR=  8.0 dB | bits= 200000 | erros= 1166 | BER=5.830e-03 | teórica AWGN=5.954e-03
+20:02:57 | qpsk       | canal=awgn   | Eb/N0= 6 dB | SNR=  9.0 dB | bits= 200000 | erros=  513 | BER=2.565e-03 | teórica AWGN=2.388e-03
+20:02:57 | qpsk       | canal=awgn   | Eb/N0= 7 dB | SNR= 10.0 dB | bits= 200000 | erros=  147 | BER=7.350e-04 | teórica AWGN=7.727e-04
+20:02:59 | qpsk       | canal=awgn   | Eb/N0= 8 dB | SNR= 11.0 dB | bits= 670000 | erros=  100 | BER=1.493e-04 | teórica AWGN=1.909e-04
+20:03:01 | qpsk       | canal=awgn   | Eb/N0= 9 dB | SNR= 12.0 dB | bits=1000000 | erros=   29 | BER=2.900e-05 | teórica AWGN=3.363e-05
+20:03:04 | qpsk       | canal=awgn   | Eb/N0=10 dB | SNR= 13.0 dB | bits=1000000 | erros=    2 | BER=2.000e-06 | teórica AWGN=3.872e-06
+20:03:06 | qpsk       | canal=awgn   | Eb/N0=11 dB | SNR= 14.0 dB | bits=1000000 | erros=    1 | BER=1.000e-06 | teórica AWGN=2.613e-07
+20:03:08 | qpsk       | canal=awgn   | Eb/N0=12 dB | SNR= 15.0 dB | bits=1000000 | erros=    0 | BER=0.000e+00 | teórica AWGN=9.006e-09
+20:03:08 | 16qam      | canal=awgn   | Eb/N0= 0 dB | SNR=  6.0 dB | bits= 200000 | erros=28203 | BER=1.410e-01 | teórica AWGN=1.392e-01
+20:03:09 | 16qam      | canal=awgn   | Eb/N0= 1 dB | SNR=  7.0 dB | bits= 200000 | erros=23853 | BER=1.193e-01 | teórica AWGN=1.183e-01
+20:03:09 | 16qam      | canal=awgn   | Eb/N0= 2 dB | SNR=  8.0 dB | bits= 200000 | erros=19445 | BER=9.723e-02 | teórica AWGN=9.756e-02
+20:03:09 | 16qam      | canal=awgn   | Eb/N0= 3 dB | SNR=  9.0 dB | bits= 200000 | erros=15343 | BER=7.672e-02 | teórica AWGN=7.742e-02
+20:03:10 | 16qam      | canal=awgn   | Eb/N0= 4 dB | SNR= 10.0 dB | bits= 200000 | erros=11726 | BER=5.863e-02 | teórica AWGN=5.862e-02
+20:03:10 | 16qam      | canal=awgn   | Eb/N0= 5 dB | SNR= 11.0 dB | bits= 200000 | erros= 8535 | BER=4.267e-02 | teórica AWGN=4.189e-02
+20:03:10 | 16qam      | canal=awgn   | Eb/N0= 6 dB | SNR= 12.0 dB | bits= 200000 | erros= 5585 | BER=2.792e-02 | teórica AWGN=2.787e-02
+20:03:11 | 16qam      | canal=awgn   | Eb/N0= 7 dB | SNR= 13.0 dB | bits= 200000 | erros= 3395 | BER=1.698e-02 | teórica AWGN=1.697e-02
+20:03:11 | 16qam      | canal=awgn   | Eb/N0= 8 dB | SNR= 14.0 dB | bits= 200000 | erros= 1836 | BER=9.180e-03 | teórica AWGN=9.247e-03
+20:03:11 | 16qam      | canal=awgn   | Eb/N0= 9 dB | SNR= 15.0 dB | bits= 200000 | erros=  873 | BER=4.365e-03 | teórica AWGN=4.390e-03
+20:03:12 | 16qam      | canal=awgn   | Eb/N0=10 dB | SNR= 16.0 dB | bits= 200000 | erros=  373 | BER=1.865e-03 | teórica AWGN=1.754e-03
+20:03:12 | 16qam      | canal=awgn   | Eb/N0=11 dB | SNR= 17.0 dB | bits= 200000 | erros=  104 | BER=5.200e-04 | teórica AWGN=5.647e-04
+20:03:13 | 16qam      | canal=awgn   | Eb/N0=12 dB | SNR= 18.0 dB | bits= 670000 | erros=  100 | BER=1.493e-04 | teórica AWGN=1.387e-04
+20:03:13 | Resultados salvos em C:\Users\pglop\Documents\trabalho-redes-modulacao\results\csv\ber_modulacao.csv
+20:03:13 | === Experimento 'rajada': Modulações digitais - canal com ruído em rajada ===
+20:03:14 | bpsk       | canal=rajada | Eb/N0= 0 dB | SNR=  0.0 dB | bits= 200000 | erros=17339 | BER=8.669e-02 | teórica AWGN=7.865e-02
+20:03:14 | bpsk       | canal=rajada | Eb/N0= 1 dB | SNR=  1.0 dB | bits= 200000 | erros=13193 | BER=6.596e-02 | teórica AWGN=5.628e-02
+20:03:15 | bpsk       | canal=rajada | Eb/N0= 2 dB | SNR=  2.0 dB | bits= 200000 | erros= 9563 | BER=4.782e-02 | teórica AWGN=3.751e-02
+20:03:16 | bpsk       | canal=rajada | Eb/N0= 3 dB | SNR=  3.0 dB | bits= 200000 | erros= 6291 | BER=3.145e-02 | teórica AWGN=2.288e-02
+20:03:16 | bpsk       | canal=rajada | Eb/N0= 4 dB | SNR=  4.0 dB | bits= 200000 | erros= 4172 | BER=2.086e-02 | teórica AWGN=1.250e-02
+20:03:17 | bpsk       | canal=rajada | Eb/N0= 5 dB | SNR=  5.0 dB | bits= 200000 | erros= 2903 | BER=1.452e-02 | teórica AWGN=5.954e-03
+20:03:18 | bpsk       | canal=rajada | Eb/N0= 6 dB | SNR=  6.0 dB | bits= 200000 | erros= 1957 | BER=9.785e-03 | teórica AWGN=2.388e-03
+20:03:18 | bpsk       | canal=rajada | Eb/N0= 7 dB | SNR=  7.0 dB | bits= 200000 | erros= 1372 | BER=6.860e-03 | teórica AWGN=7.727e-04
+20:03:19 | bpsk       | canal=rajada | Eb/N0= 8 dB | SNR=  8.0 dB | bits= 200000 | erros= 1055 | BER=5.275e-03 | teórica AWGN=1.909e-04
+20:03:20 | bpsk       | canal=rajada | Eb/N0= 9 dB | SNR=  9.0 dB | bits= 200000 | erros=  845 | BER=4.225e-03 | teórica AWGN=3.363e-05
+20:03:21 | bpsk       | canal=rajada | Eb/N0=10 dB | SNR= 10.0 dB | bits= 200000 | erros=  696 | BER=3.480e-03 | teórica AWGN=3.872e-06
+20:03:22 | bpsk       | canal=rajada | Eb/N0=11 dB | SNR= 11.0 dB | bits= 200000 | erros=  466 | BER=2.330e-03 | teórica AWGN=2.613e-07
+20:03:23 | bpsk       | canal=rajada | Eb/N0=12 dB | SNR= 12.0 dB | bits= 200000 | erros=  304 | BER=1.520e-03 | teórica AWGN=9.006e-09
+20:03:23 | qpsk       | canal=rajada | Eb/N0= 0 dB | SNR=  3.0 dB | bits= 200000 | erros=17479 | BER=8.740e-02 | teórica AWGN=7.865e-02
+20:03:23 | qpsk       | canal=rajada | Eb/N0= 1 dB | SNR=  4.0 dB | bits= 200000 | erros=13343 | BER=6.671e-02 | teórica AWGN=5.628e-02
+20:03:24 | qpsk       | canal=rajada | Eb/N0= 2 dB | SNR=  5.0 dB | bits= 200000 | erros= 9636 | BER=4.818e-02 | teórica AWGN=3.751e-02
+20:03:24 | qpsk       | canal=rajada | Eb/N0= 3 dB | SNR=  6.0 dB | bits= 200000 | erros= 6153 | BER=3.077e-02 | teórica AWGN=2.288e-02
+20:03:25 | qpsk       | canal=rajada | Eb/N0= 4 dB | SNR=  7.0 dB | bits= 200000 | erros= 4009 | BER=2.005e-02 | teórica AWGN=1.250e-02
+20:03:25 | qpsk       | canal=rajada | Eb/N0= 5 dB | SNR=  8.0 dB | bits= 200000 | erros= 2539 | BER=1.269e-02 | teórica AWGN=5.954e-03
+20:03:26 | qpsk       | canal=rajada | Eb/N0= 6 dB | SNR=  9.0 dB | bits= 200000 | erros= 1829 | BER=9.145e-03 | teórica AWGN=2.388e-03
+20:03:26 | qpsk       | canal=rajada | Eb/N0= 7 dB | SNR= 10.0 dB | bits= 200000 | erros= 1486 | BER=7.430e-03 | teórica AWGN=7.727e-04
+20:03:27 | qpsk       | canal=rajada | Eb/N0= 8 dB | SNR= 11.0 dB | bits= 200000 | erros= 1073 | BER=5.365e-03 | teórica AWGN=1.909e-04
+20:03:28 | qpsk       | canal=rajada | Eb/N0= 9 dB | SNR= 12.0 dB | bits= 200000 | erros=  634 | BER=3.170e-03 | teórica AWGN=3.363e-05
+20:03:28 | qpsk       | canal=rajada | Eb/N0=10 dB | SNR= 13.0 dB | bits= 200000 | erros=  614 | BER=3.070e-03 | teórica AWGN=3.872e-06
+20:03:28 | qpsk       | canal=rajada | Eb/N0=11 dB | SNR= 14.0 dB | bits= 200000 | erros=  477 | BER=2.385e-03 | teórica AWGN=2.613e-07
+20:03:29 | qpsk       | canal=rajada | Eb/N0=12 dB | SNR= 15.0 dB | bits= 200000 | erros=  264 | BER=1.320e-03 | teórica AWGN=9.006e-09
+20:03:29 | 16qam      | canal=rajada | Eb/N0= 0 dB | SNR=  6.0 dB | bits= 200000 | erros=29877 | BER=1.494e-01 | teórica AWGN=1.392e-01
+20:03:29 | 16qam      | canal=rajada | Eb/N0= 1 dB | SNR=  7.0 dB | bits= 200000 | erros=25931 | BER=1.297e-01 | teórica AWGN=1.183e-01
+20:03:30 | 16qam      | canal=rajada | Eb/N0= 2 dB | SNR=  8.0 dB | bits= 200000 | erros=21157 | BER=1.058e-01 | teórica AWGN=9.756e-02
+20:03:30 | 16qam      | canal=rajada | Eb/N0= 3 dB | SNR=  9.0 dB | bits= 200000 | erros=17492 | BER=8.746e-02 | teórica AWGN=7.742e-02
+20:03:31 | 16qam      | canal=rajada | Eb/N0= 4 dB | SNR= 10.0 dB | bits= 200000 | erros=13458 | BER=6.729e-02 | teórica AWGN=5.862e-02
+20:03:31 | 16qam      | canal=rajada | Eb/N0= 5 dB | SNR= 11.0 dB | bits= 200000 | erros=10090 | BER=5.045e-02 | teórica AWGN=4.189e-02
+20:03:31 | 16qam      | canal=rajada | Eb/N0= 6 dB | SNR= 12.0 dB | bits= 200000 | erros= 7297 | BER=3.648e-02 | teórica AWGN=2.787e-02
+20:03:31 | 16qam      | canal=rajada | Eb/N0= 7 dB | SNR= 13.0 dB | bits= 200000 | erros= 5061 | BER=2.531e-02 | teórica AWGN=1.697e-02
+20:03:32 | 16qam      | canal=rajada | Eb/N0= 8 dB | SNR= 14.0 dB | bits= 200000 | erros= 3003 | BER=1.502e-02 | teórica AWGN=9.247e-03
+20:03:32 | 16qam      | canal=rajada | Eb/N0= 9 dB | SNR= 15.0 dB | bits= 200000 | erros= 1875 | BER=9.375e-03 | teórica AWGN=4.390e-03
+20:03:32 | 16qam      | canal=rajada | Eb/N0=10 dB | SNR= 16.0 dB | bits= 200000 | erros= 1565 | BER=7.825e-03 | teórica AWGN=1.754e-03
+20:03:33 | 16qam      | canal=rajada | Eb/N0=11 dB | SNR= 17.0 dB | bits= 200000 | erros= 1170 | BER=5.850e-03 | teórica AWGN=5.647e-04
+20:03:33 | 16qam      | canal=rajada | Eb/N0=12 dB | SNR= 18.0 dB | bits= 200000 | erros=  663 | BER=3.315e-03 | teórica AWGN=1.387e-04
+20:03:33 | Resultados salvos em C:\Users\pglop\Documents\trabalho-redes-modulacao\results\csv\ber_rajada.csv
+20:03:34 | Figura salva em C:\Users\pglop\Documents\trabalho-redes-modulacao\results\figuras\ber_linha.png
+20:03:35 | Figura salva em C:\Users\pglop\Documents\trabalho-redes-modulacao\results\figuras\ber_linha_snr.png
+20:03:35 | Figura salva em C:\Users\pglop\Documents\trabalho-redes-modulacao\results\figuras\ber_modulacao.png
+20:03:36 | Figura salva em C:\Users\pglop\Documents\trabalho-redes-modulacao\results\figuras\ber_modulacao_snr.png
+20:03:37 | Figura salva em C:\Users\pglop\Documents\trabalho-redes-modulacao\results\figuras\ber_rajada.png
+20:03:38 | Figura salva em C:\Users\pglop\Documents\trabalho-redes-modulacao\results\figuras\ber_rajada_snr.png
+20:03:38 | Figura salva em C:\Users\pglop\Documents\trabalho-redes-modulacao\results\figuras\formas_de_onda.png
+20:03:39 | Figura salva em C:\Users\pglop\Documents\trabalho-redes-modulacao\results\figuras\constelacoes.png
+20:03:39 | Figura salva em C:\Users\pglop\Documents\trabalho-redes-modulacao\results\figuras\posicao_erros.png
+20:03:39 | === Demonstração | canal=awgn | Eb/N0=5 dB ===
+20:03:39 | Mensagem original : Redes de Computadores: transmissao digital com ruido!
+20:03:39 | Bits (primeiros 32): 01010010011001010110010001100101 ... (424 bits)
+20:03:39 | Etapas de cada esquema para o 1º caractere 'R':
+20:03:39 | --- NRZ polar (1 bit(s)/símbolo, SNR = 5.0 dB) ---
+20:03:39 |    bits enviados  : 0 1 0 1 0 0 1 0
+20:03:39 |    sinal enviado  : -1.00 +1.00 -1.00 +1.00 -1.00 -1.00 +1.00 -1.00
+20:03:39 |    sinal recebido : -0.76 +0.95 -1.13 +1.54 -1.10 -0.42 +1.17 -0.60
+20:03:39 |    bits decididos : 0 1 0 1 0 0 1 0
+20:03:39 | --- Manchester (0.5 bit(s)/símbolo, SNR = 2.0 dB) ---
+20:03:39 |    bits enviados  : 0 1 0 1 0 0 1 0
+20:03:39 |    sinal enviado  : +1.00 -1.00 -1.00 +1.00 +1.00 -1.00 -1.00 +1.00 +1.00 -1.00 +1.00 -1.00 -1.00 +1.00 +1.00 -1.00
+20:03:39 |    sinal recebido : +1.35 -0.84 -0.71 +1.53 +1.22 -0.66 -0.98 +0.22 +1.48 -1.10 +0.06 -0.75 -0.53 +1.13 +1.24 -1.42
+20:03:39 |    bits decididos : 0 1 0 1 0 0 1 0
+20:03:39 | --- AMI bipolar (1 bit(s)/símbolo, SNR = 5.0 dB) ---
+20:03:39 |    bits enviados  : 0 1 0 1 0 0 1 0
+20:03:39 |    sinal enviado  : +0.00 +1.00 +0.00 -1.00 +0.00 +0.00 +1.00 +0.00
+20:03:39 |    sinal recebido : -0.23 +1.01 -0.02 -0.72 +0.01 -0.13 +1.24 -0.04
+20:03:39 |    bits decididos : 0 1 0 1 0 0 1 0
+20:03:39 | --- BPSK (1 bit(s)/símbolo, SNR = 5.0 dB) ---
+20:03:39 |    bits enviados  : 0 1 0 1 0 0 1 0
+20:03:39 |    sinal enviado  : -1.00+0.00j +1.00+0.00j -1.00+0.00j +1.00+0.00j -1.00+0.00j -1.00+0.00j +1.00+0.00j -1.00+0.00j
+20:03:39 |    sinal recebido : -1.13-0.19j +1.53+0.20j -0.72-0.50j +0.70+0.20j -1.61+0.08j -1.32+0.03j +1.11+0.44j -0.29-0.52j
+20:03:39 |    bits decididos : 0 1 0 1 0 0 1 0
+20:03:39 | --- QPSK (2 bit(s)/símbolo, SNR = 8.0 dB) ---
+20:03:39 |    bits enviados  : 0 1 0 1 0 0 1 0
+20:03:39 |    sinal enviado  : -0.71+0.71j -0.71+0.71j -0.71-0.71j +0.71-0.71j
+20:03:39 |    sinal recebido : -0.99+0.38j -0.53+0.43j -0.46-0.57j +0.76-0.64j
+20:03:39 |    bits decididos : 0 1 0 1 0 0 1 0
+20:03:39 | --- 16-QAM (4 bit(s)/símbolo, SNR = 11.0 dB) ---
+20:03:39 |    bits enviados  : 0 1 0 1 0 0 1 0
+20:03:39 |    sinal enviado  : -0.32-0.32j -0.95+0.95j
+20:03:39 |    sinal recebido : -0.11-0.28j -0.68+0.79j
+20:03:39 |    bits decididos : 0 1 0 1 0 0 1 0
+20:03:39 | Resumo da mensagem completa:
+20:03:39 | NRZ polar    | erros=   5 | BER=0.0118 | recebido: Redes de Computadores:0transmirsao di?ital com rukfo!
+20:03:39 | Manchester   | erros=   1 | BER=0.0024 | recebido: Redes de Computadores: transmiss?o digital com ruido!
+20:03:39 | AMI bipolar  | erros=  26 | BER=0.0613 | recebido: Rede? de Sompqtaeobm?: 4rqns-?3rAo $igi?dl Com!rgido%
+20:03:39 | BPSK         | erros=   0 | BER=0.0000 | recebido: Redes de Computadores: transmissao digital com ruido!
+20:03:39 | QPSK         | erros=   3 | BER=0.0071 | recebido: Redes de Computadores: transmissao `igita? com ruid?!
+20:03:39 | 16-QAM       | erros=  16 | BER=0.0377 | recebido: Rdd%s de Cgm?quadofes? tra.s?issao digktal com suhlo!
+20:03:39 | === Demonstração | canal=rajada | Eb/N0=5 dB ===
+20:03:39 | Mensagem original : Redes de Computadores: transmissao digital com ruido!
+20:03:39 | Bits (primeiros 32): 01010010011001010110010001100101 ... (424 bits)
+20:03:39 | Etapas de cada esquema para o 1º caractere 'R':
+20:03:39 | --- NRZ polar (1 bit(s)/símbolo, SNR = 5.0 dB) ---
+20:03:39 |    bits enviados  : 0 1 0 1 0 0 1 0
+20:03:39 |    sinal enviado  : -1.00 +1.00 -1.00 +1.00 -1.00 -1.00 +1.00 -1.00
+20:03:39 |    sinal recebido : -1.27 +0.80 -1.38 +0.64 -1.09 -0.81 +1.38 -0.80
+20:03:39 |    bits decididos : 0 1 0 1 0 0 1 0
+20:03:39 | --- Manchester (0.5 bit(s)/símbolo, SNR = 2.0 dB) ---
+20:03:39 |    bits enviados  : 0 1 0 1 0 0 1 0
+20:03:39 |    sinal enviado  : +1.00 -1.00 -1.00 +1.00 +1.00 -1.00 -1.00 +1.00 +1.00 -1.00 +1.00 -1.00 -1.00 +1.00 +1.00 -1.00
+20:03:39 |    sinal recebido : +1.72 -1.74 -1.11 +1.94 +0.62 -1.65 -1.83 -0.38 +2.14 -0.92 +1.92 -0.26 +0.38 +0.84 +0.16 -1.42
+20:03:39 |    bits decididos : 0 1 0 1 0 0 1 0
+20:03:39 | --- AMI bipolar (1 bit(s)/símbolo, SNR = 5.0 dB) ---
+20:03:39 |    bits enviados  : 0 1 0 1 0 0 1 0
+20:03:39 |    sinal enviado  : +0.00 +1.00 +0.00 -1.00 +0.00 +0.00 +1.00 +0.00
+20:03:39 |    sinal recebido : +0.35 +0.68 +0.44 -0.85 +0.34 +0.12 +1.45 -0.02
+20:03:39 |    bits decididos : 0 1 0 1 0 0 1 0
+20:03:39 | --- BPSK (1 bit(s)/símbolo, SNR = 5.0 dB) ---
+20:03:39 |    bits enviados  : 0 1 0 1 0 0 1 0
+20:03:39 |    sinal enviado  : -1.00+0.00j +1.00+0.00j -1.00+0.00j +1.00+0.00j -1.00+0.00j -1.00+0.00j +1.00+0.00j -1.00+0.00j
+20:03:39 |    sinal recebido : -1.49+0.64j +1.96+0.13j -1.32+0.02j +1.05-0.29j -1.68-0.39j -0.74-0.60j +0.36-0.37j -0.86-0.11j
+20:03:39 |    bits decididos : 0 1 0 1 0 0 1 0
+20:03:39 | --- QPSK (2 bit(s)/símbolo, SNR = 8.0 dB) ---
+20:03:39 |    bits enviados  : 0 1 0 1 0 0 1 0
+20:03:39 |    sinal enviado  : -0.71+0.71j -0.71+0.71j -0.71-0.71j +0.71-0.71j
+20:03:39 |    sinal recebido : -0.93+0.93j -0.40+0.41j -0.82-1.04j +0.74-0.36j
+20:03:39 |    bits decididos : 0 1 0 1 0 0 1 0
+20:03:39 | --- 16-QAM (4 bit(s)/símbolo, SNR = 11.0 dB) ---
+20:03:39 |    bits enviados  : 0 1 0 1 0 0 1 0
+20:03:39 |    sinal enviado  : -0.32-0.32j -0.95+0.95j
+20:03:39 |    sinal recebido : -0.11-0.75j -1.13+1.13j
+20:03:39 |    bits decididos : 0 1 0 0 0 0 1 0
+20:03:39 | Resumo da mensagem completa:
+20:03:39 | NRZ polar    | erros=   5 | BER=0.0118 | recebido: Redes de Computadores: transmissao digital com+rUmdo!
+20:03:39 | Manchester   | erros=   9 | BER=0.0212 | recebido: Redd# de Compu4adores: tp!nsmissao digitam co? ruido!
+20:03:39 | AMI bipolar  | erros=  20 | BER=0.0472 | recebido: Redes te`B?mp?tcfoves2`transmissao dmgmtam com%rek`o)
+20:03:39 | BPSK         | erros=   9 | BER=0.0212 | recebido: Redes de Compwt!fg?es: tran{missao digital0aom ruido!
+20:03:39 | QPSK         | erros=   0 | BER=0.0000 | recebido: Redes de Computadores: transmissao digital com ruido!
+20:03:39 | 16-QAM       | erros=  21 | BER=0.0495 | recebido: Bl$es dt$Ao,p?te`ora1: uransmiss?o ?igital com r?i`o!

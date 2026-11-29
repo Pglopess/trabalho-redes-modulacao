@@ -19,7 +19,7 @@ import config
 from src import graficos
 from src.esquemas import ESQUEMAS
 from src.fonte import texto_para_bits, bits_para_texto
-from src.metricas import contar_erros
+from src.metricas import contar_erros, ebn0_para_snr
 from src.simulacao import executar_experimento, transmitir
 
 
@@ -38,18 +38,46 @@ def configurar_log():
     )
 
 
+def formatar_simbolos(simbolos):
+    """Transforma uma lista de símbolos em texto: reais como +1.00, complexos como +0.71-0.71j."""
+    partes = []
+    for s in simbolos:
+        if isinstance(s, complex):
+            partes.append("%+.2f%+.2fj" % (s.real, s.imag))
+        else:
+            partes.append("%+.2f" % s)
+    return " ".join(partes)
+
+
 def rodar_demo(mensagem, ebn0_db, tipo_canal):
     bits = texto_para_bits(mensagem)
     logging.info("=== Demonstração | canal=%s | Eb/N0=%s dB ===", tipo_canal, ebn0_db)
     logging.info("Mensagem original : %s", mensagem)
     logging.info("Bits (primeiros 32): %s ... (%d bits)",
                  "".join(str(b) for b in bits[:32]), len(bits))
+    logging.info("Etapas de cada esquema para o 1º caractere '%s':", mensagem[0])
+
+    resumo = []
     for nome_esquema in ESQUEMAS:
-        recebidos, _, _ = transmitir(bits, nome_esquema, ebn0_db, tipo_canal)
+        esquema = ESQUEMAS[nome_esquema]
+        recebidos, enviados, sinal_recebido = transmitir(bits, nome_esquema, ebn0_db, tipo_canal)
         erros = contar_erros(bits, recebidos)
-        logging.info("%-12s | erros=%4d | BER=%.4f | recebido: %s",
-                     ESQUEMAS[nome_esquema]["nome"], erros, erros / len(bits),
-                     bits_para_texto(recebidos))
+
+        # Quantos símbolos correspondem aos 8 bits do primeiro caractere.
+        n_simbolos = int(8 / esquema["bits_por_simbolo"])
+        snr_db = ebn0_para_snr(ebn0_db, esquema["bits_por_simbolo"])
+
+        logging.info("--- %s (%s bit(s)/símbolo, SNR = %.1f dB) ---",
+                     esquema["nome"], esquema["bits_por_simbolo"], snr_db)
+        logging.info("   bits enviados  : %s", " ".join(str(b) for b in bits[:8]))
+        logging.info("   sinal enviado  : %s", formatar_simbolos(enviados[:n_simbolos]))
+        logging.info("   sinal recebido : %s", formatar_simbolos(sinal_recebido[:n_simbolos]))
+        logging.info("   bits decididos : %s", " ".join(str(b) for b in recebidos[:8]))
+        resumo.append((esquema["nome"], erros, erros / len(bits), bits_para_texto(recebidos)))
+
+    logging.info("Resumo da mensagem completa:")
+    for nome, erros, ber, texto in resumo:
+        logging.info("%-12s | erros=%4d | BER=%.4f | recebido: %s", nome, erros, ber, texto)
 
 
 def rodar_ber(nome_experimento):
@@ -62,7 +90,8 @@ def rodar_ber(nome_experimento):
 
 def rodar_graficos():
     for nome in config.EXPERIMENTOS:
-        graficos.grafico_ber(nome)
+        graficos.grafico_ber(nome, eixo_x="ebn0")
+        graficos.grafico_ber(nome, eixo_x="snr")
     graficos.grafico_formas_de_onda()
     graficos.grafico_constelacoes()
     graficos.grafico_posicao_erros()

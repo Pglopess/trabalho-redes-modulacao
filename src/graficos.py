@@ -1,5 +1,5 @@
 """
-Gráficos: curvas de BER x Eb/N0, formas de onda, constelações e posição dos erros.
+Gráficos: curvas de BER x Eb/N0 e x SNR, formas de onda, constelações e posição dos erros.
 """
 
 import csv
@@ -13,6 +13,7 @@ import config
 from src.esquemas import ESQUEMAS
 from src.fonte import bits_aleatorios
 from src import codificacao_linha as linha
+from src.metricas import ebn0_para_snr
 from src.simulacao import transmitir
 
 CORES = ["#1f77b4", "#d62728", "#2ca02c", "#9467bd"]
@@ -39,11 +40,16 @@ def _ler_csv(caminho):
     return dados
 
 
-def grafico_ber(nome_experimento):
-    """Pontos = simulação | linha tracejada = teoria em AWGN."""
+def grafico_ber(nome_experimento, eixo_x="ebn0"):
+    """
+    Pontos = simulação | linha tracejada = teoria em AWGN.
+    eixo_x = "ebn0": eixo horizontal em Eb/N0 (comparação justa entre esquemas)
+    eixo_x = "snr" : eixo horizontal em SNR por símbolo (Es/N0), como pede o enunciado
+    """
     experimento = config.EXPERIMENTOS[nome_experimento]
     dados = _ler_csv(config.PASTA_CSV / ("ber_" + nome_experimento + ".csv"))
 
+    # Eixo fino para desenhar a curva teórica lisa (0 a 12 dB, passo 0,25).
     eixo_fino = []
     for i in range(49):
         eixo_fino.append(i * 0.25)
@@ -52,30 +58,46 @@ def grafico_ber(nome_experimento):
     for indice, nome_esquema in enumerate(experimento["esquemas"]):
         cor = CORES[indice % len(CORES)]
         nome = ESQUEMAS[nome_esquema]["nome"]
+        bits_por_simbolo = ESQUEMAS[nome_esquema]["bits_por_simbolo"]
+
+        # Para o eixo em SNR, cada esquema é deslocado de 10*log10(bits por símbolo).
+        if eixo_x == "snr":
+            deslocamento = ebn0_para_snr(0, bits_por_simbolo)
+        else:
+            deslocamento = 0
 
         # Pontos com BER = 0 não aparecem em escala logarítmica: são descartados.
         x_sim = []
         y_sim = []
         for ebn0, ber in dados[nome_esquema]:
             if ber > 0:
-                x_sim.append(ebn0)
+                x_sim.append(ebn0 + deslocamento)
                 y_sim.append(ber)
         eixo.semilogy(x_sim, y_sim, "o-", color=cor, label=nome + " (simulado)")
 
         teoria = ESQUEMAS[nome_esquema]["teoria"]
+        x_teo = []
         y_teo = []
         for ebn0 in eixo_fino:
+            x_teo.append(ebn0 + deslocamento)
             y_teo.append(teoria(ebn0))
-        eixo.semilogy(eixo_fino, y_teo, "--", color=cor, alpha=0.6,
+        eixo.semilogy(x_teo, y_teo, "--", color=cor, alpha=0.6,
                       label=nome + " (teórico AWGN)")
 
-    eixo.set_title(experimento["titulo"])
-    eixo.set_xlabel("Eb/N0 (dB)")
+    if eixo_x == "snr":
+        eixo.set_title(experimento["titulo"] + " (eixo em SNR)")
+        eixo.set_xlabel("SNR por símbolo, Es/N0 (dB)")
+        nome_arquivo = "ber_" + nome_experimento + "_snr.png"
+    else:
+        eixo.set_title(experimento["titulo"])
+        eixo.set_xlabel("Eb/N0 (dB)")
+        nome_arquivo = "ber_" + nome_experimento + ".png"
+
     eixo.set_ylabel("BER")
     eixo.set_ylim(1e-6, 1)
     eixo.grid(True, which="both", alpha=0.3)
     eixo.legend(fontsize=8)
-    _salvar(figura, "ber_" + nome_experimento + ".png")
+    _salvar(figura, nome_arquivo)
 
 
 def _degraus(simbolos, duracao):
@@ -99,7 +121,7 @@ def grafico_formas_de_onda(bits=None):
 
     sinais = [
         ("NRZ polar", linha.nrz_codificar(bits), 1.0),
-        ("Manchester", linha.manchester_codificar(bits), 0.5),  
+        ("Manchester", linha.manchester_codificar(bits), 0.5),   # 2 símbolos por bit
         ("AMI bipolar", linha.ami_codificar(bits), 1.0),
     ]
 

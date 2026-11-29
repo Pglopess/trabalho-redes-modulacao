@@ -26,7 +26,7 @@ def db_para_linear(valor_db):
     return 10 ** (valor_db / 10)
 
 
-# ---------------------------------------------------------------- curvas teóricas
+# curvas teóricas
 
 def teoria_antipodal(ebn0_db):
     """NRZ polar, Manchester, BPSK e QPSK (Gray): Pb = Q(raiz(2 Eb/N0))."""
@@ -47,7 +47,7 @@ def teoria_16qam(ebn0_db):
     return 0.75 * funcao_q(math.sqrt(0.8 * db_para_linear(ebn0_db)))
 
 
-# ---------------------------------------------------------------- Eb/N0 <-> SNR
+# Eb/N0 <-> SNR
 
 def ebn0_para_snr(ebn0_db, bits_por_simbolo):
     """

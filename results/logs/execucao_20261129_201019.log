@@ -1,0 +1,41 @@
+20:10:19 | === Demonstração | canal=rajada | Eb/N0=8.0 dB ===
+20:10:19 | Mensagem original : Redes de Computadores: transmissao digital com ruido!
+20:10:19 | Bits (primeiros 32): 01010010011001010110010001100101 ... (424 bits)
+20:10:19 | Etapas de cada esquema para o 1º caractere 'R':
+20:10:19 | --- NRZ polar (1 bit(s)/símbolo, SNR = 8.0 dB) ---
+20:10:19 |    bits enviados  : 0 1 0 1 0 0 1 0
+20:10:19 |    sinal enviado  : -1.00 +1.00 -1.00 +1.00 -1.00 -1.00 +1.00 -1.00
+20:10:19 |    sinal recebido : -0.78 +1.04 -1.26 +0.47 -0.81 -0.96 +1.13 -0.61
+20:10:19 |    bits decididos : 0 1 0 1 0 0 1 0
+20:10:19 | --- Manchester (0.5 bit(s)/símbolo, SNR = 5.0 dB) ---
+20:10:19 |    bits enviados  : 0 1 0 1 0 0 1 0
+20:10:19 |    sinal enviado  : +1.00 -1.00 -1.00 +1.00 +1.00 -1.00 -1.00 +1.00 +1.00 -1.00 +1.00 -1.00 -1.00 +1.00 +1.00 -1.00
+20:10:19 |    sinal recebido : +1.05 -1.81 -1.61 +0.34 +0.83 -0.93 -1.57 +1.21 +1.09 -1.32 +0.50 -1.10 -0.29 +1.38 +1.19 -1.12
+20:10:19 |    bits decididos : 0 1 0 1 0 0 1 0
+20:10:19 | --- AMI bipolar (1 bit(s)/símbolo, SNR = 8.0 dB) ---
+20:10:19 |    bits enviados  : 0 1 0 1 0 0 1 0
+20:10:19 |    sinal enviado  : +0.00 +1.00 +0.00 -1.00 +0.00 +0.00 +1.00 +0.00
+20:10:19 |    sinal recebido : +0.09 +1.28 +0.24 -0.62 -0.00 +0.19 +0.87 +0.10
+20:10:19 |    bits decididos : 0 1 0 1 0 0 1 0
+20:10:19 | --- BPSK (1 bit(s)/símbolo, SNR = 8.0 dB) ---
+20:10:19 |    bits enviados  : 0 1 0 1 0 0 1 0
+20:10:19 |    sinal enviado  : -1.00+0.00j +1.00+0.00j -1.00+0.00j +1.00+0.00j -1.00+0.00j -1.00+0.00j +1.00+0.00j -1.00+0.00j
+20:10:19 |    sinal recebido : -0.85+0.12j +0.97+0.34j -1.07-0.23j +0.81+0.00j -1.01+0.02j -0.55-0.30j +1.07+0.10j -1.02-0.13j
+20:10:19 |    bits decididos : 0 1 0 1 0 0 1 0
+20:10:19 | --- QPSK (2 bit(s)/símbolo, SNR = 11.0 dB) ---
+20:10:19 |    bits enviados  : 0 1 0 1 0 0 1 0
+20:10:19 |    sinal enviado  : -0.71+0.71j -0.71+0.71j -0.71-0.71j +0.71-0.71j
+20:10:19 |    sinal recebido : -0.50+0.83j -0.63+0.79j -1.00-0.69j +0.46-0.92j
+20:10:19 |    bits decididos : 0 1 0 1 0 0 1 0
+20:10:19 | --- 16-QAM (4 bit(s)/símbolo, SNR = 14.0 dB) ---
+20:10:19 |    bits enviados  : 0 1 0 1 0 0 1 0
+20:10:19 |    sinal enviado  : -0.32-0.32j -0.95+0.95j
+20:10:19 |    sinal recebido : -0.57-0.04j -0.97+0.89j
+20:10:19 |    bits decididos : 0 1 0 1 0 0 1 0
+20:10:19 | Resumo da mensagem completa:
+20:10:19 | NRZ polar    | erros=  14 | BER=0.0330 | recebido: Redes de SnMxUuabopm?: t`ensmissao digital com ruido!
+20:10:19 | Manchester   | erros=   0 | BER=0.0000 | recebido: Redes de Computadores: transmissao digital com ruido!
+20:10:19 | AMI bipolar  | erros=   9 | BER=0.0212 | recebido: Redes?de Compu?#dores? t?ansmissao digital com ruido!
+20:10:19 | BPSK         | erros=   0 | BER=0.0000 | recebido: Redes de Computadores: transmissao digital com ruido!
+20:10:19 | QPSK         | erros=   6 | BER=0.0142 | recebido: Redes de Computadores: transo)ssao digital com ru)\o!
+20:10:19 | 16-QAM       | erros=   2 | BER=0.0047 | recebido: Rmdes d? Computadores: transmissao digital com ruido!

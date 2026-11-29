@@ -6,7 +6,7 @@ import csv
 import logging
 
 import matplotlib
-matplotlib.use("Agg")      # salva em arquivo sem precisar abrir janela
+matplotlib.use("Agg")     
 import matplotlib.pyplot as plt
 
 import config
@@ -49,7 +49,6 @@ def grafico_ber(nome_experimento, eixo_x="ebn0"):
     experimento = config.EXPERIMENTOS[nome_experimento]
     dados = _ler_csv(config.PASTA_CSV / ("ber_" + nome_experimento + ".csv"))
 
-    # Eixo fino para desenhar a curva teórica lisa (0 a 12 dB, passo 0,25).
     eixo_fino = []
     for i in range(49):
         eixo_fino.append(i * 0.25)
@@ -60,7 +59,6 @@ def grafico_ber(nome_experimento, eixo_x="ebn0"):
         nome = ESQUEMAS[nome_esquema]["nome"]
         bits_por_simbolo = ESQUEMAS[nome_esquema]["bits_por_simbolo"]
 
-        # Para o eixo em SNR, cada esquema é deslocado de 10*log10(bits por símbolo).
         if eixo_x == "snr":
             deslocamento = ebn0_para_snr(0, bits_por_simbolo)
         else:

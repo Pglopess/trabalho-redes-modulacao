@@ -20,7 +20,7 @@ from src import modulacao as mod
 from src import metricas
 
 ESQUEMAS = {
-    # ---------------- codificação de linha (banda base)
+    # codificação de linha (banda base)
     "nrz": {
         "nome": "NRZ polar",
         "codificar": linha.nrz_codificar,
@@ -45,7 +45,7 @@ ESQUEMAS = {
         "bits_por_grupo": 1,
         "bits_por_simbolo": 1,
     },
-    # ---------------- modulações digitais
+    # modulações digitais
     "bpsk": {
         "nome": "BPSK",
         "codificar": mod.bpsk_modular,

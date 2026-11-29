@@ -28,8 +28,6 @@ def nrz_decodificar(recebido):
 
 
 #  Manchester
-# Convenção IEEE 802.3: bit 1 -> transição baixo->alto [-1, +1]
-#                       bit 0 -> transição alto->baixo [+1, -1]
 # São 2 símbolos por bit: o sinal ocupa o dobro de banda do NRZ.
 
 def manchester_codificar(bits):

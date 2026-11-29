@@ -20,7 +20,6 @@ def transmitir(bits, nome_esquema, ebn0_db, tipo_canal="awgn"):
     esquema = ESQUEMAS[nome_esquema]
 
     # Completa com zeros se a quantidade de bits não fechar um símbolo inteiro
-    # (ex.: QPSK precisa de número par de bits).
     quantidade_original = len(bits)
     bits = list(bits)
     while len(bits) % esquema["bits_por_simbolo"] != 0:

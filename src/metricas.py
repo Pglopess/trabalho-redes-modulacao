@@ -26,7 +26,7 @@ def db_para_linear(valor_db):
     return 10 ** (valor_db / 10)
 
 
-# ---------------------------------------------------------------- curvas teóricas
+# curvas teóricas
 
 def teoria_antipodal(ebn0_db):
     """NRZ polar, Manchester, BPSK e QPSK (Gray): Pb = Q(raiz(2 Eb/N0))."""

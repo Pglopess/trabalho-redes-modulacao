@@ -44,7 +44,6 @@ def grafico_ber(nome_experimento):
     experimento = config.EXPERIMENTOS[nome_experimento]
     dados = _ler_csv(config.PASTA_CSV / ("ber_" + nome_experimento + ".csv"))
 
-    # Eixo fino para desenhar a curva teórica lisa (0 a 12 dB, passo 0,25).
     eixo_fino = []
     for i in range(49):
         eixo_fino.append(i * 0.25)
@@ -100,7 +99,7 @@ def grafico_formas_de_onda(bits=None):
 
     sinais = [
         ("NRZ polar", linha.nrz_codificar(bits), 1.0),
-        ("Manchester", linha.manchester_codificar(bits), 0.5),   # 2 símbolos por bit
+        ("Manchester", linha.manchester_codificar(bits), 0.5),  
         ("AMI bipolar", linha.ami_codificar(bits), 1.0),
     ]
 

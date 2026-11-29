@@ -1,11 +1,10 @@
 """
 Codificação de linha (banda base).
-
 Cada função "codificar" transforma bits em níveis de tensão (números reais).
 Cada função "decodificar" recebe os níveis com ruído e decide qual bit foi enviado.
 """
 
-# ---------------------------------------------------------------- NRZ polar
+# NRZ polar
 # bit 1 -> +1 V | bit 0 -> -1 V  (1 símbolo por bit)
 
 def nrz_codificar(bits):
@@ -28,7 +27,7 @@ def nrz_decodificar(recebido):
     return bits
 
 
-# ---------------------------------------------------------------- Manchester
+#  Manchester
 # Convenção IEEE 802.3: bit 1 -> transição baixo->alto [-1, +1]
 #                       bit 0 -> transição alto->baixo [+1, -1]
 # São 2 símbolos por bit: o sinal ocupa o dobro de banda do NRZ.
@@ -58,7 +57,7 @@ def manchester_decodificar(recebido):
     return bits
 
 
-# ---------------------------------------------------------------- AMI bipolar
+#  AMI bipolar
 # bit 0 -> 0 V | bit 1 -> alterna entre +1 V e -1 V  (3 níveis, 1 símbolo por bit)
 
 def ami_codificar(bits):

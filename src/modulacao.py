@@ -8,7 +8,7 @@ As constelações são normalizadas para energia média 1 por símbolo.
 
 import math
 
-# ---------------------------------------------------------------- BPSK
+# BPSK
 # 1 bit por símbolo: bit 1 -> +1 | bit 0 -> -1
 
 def bpsk_modular(bits):
@@ -31,9 +31,8 @@ def bpsk_demodular(recebido):
     return bits
 
 
-# ---------------------------------------------------------------- QPSK
+#  QPSK
 # 2 bits por símbolo: 1º bit define o sinal de I, 2º bit o sinal de Q.
-# Esse mapeamento já é Gray: vizinhos diferem em apenas 1 bit.
 
 ESCALA_QPSK = 1 / math.sqrt(2)
 
@@ -67,7 +66,7 @@ def qpsk_demodular(recebido):
     return bits
 
 
-# ---------------------------------------------------------------- 16-QAM
+# 16-QAM
 # 4 bits por símbolo: 2 bits escolhem o nível de I e 2 bits o nível de Q.
 # Níveis -3, -1, +1, +3 com código Gray (vizinhos diferem em 1 bit).
 

@@ -1,0 +1,9 @@
+17:16:02 | === Demonstração | canal=awgn | Eb/N0=10.0 dB ===
+17:16:02 | Mensagem original : Redes de Computadores: transmissao digital com ruido!
+17:16:02 | Bits (primeiros 32): 01010010011001010110010001100101 ... (424 bits)
+17:16:02 | NRZ polar    | erros=   0 | BER=0.0000 | recebido: Redes de Computadores: transmissao digital com ruido!
+17:16:02 | Manchester   | erros=   0 | BER=0.0000 | recebido: Redes de Computadores: transmissao digital com ruido!
+17:16:02 | AMI bipolar  | erros=   0 | BER=0.0000 | recebido: Redes de Computadores: transmissao digital com ruido!
+17:16:02 | BPSK         | erros=   0 | BER=0.0000 | recebido: Redes de Computadores: transmissao digital com ruido!
+17:16:02 | QPSK         | erros=   0 | BER=0.0000 | recebido: Redes de Computadores: transmissao digital com ruido!
+17:16:02 | 16-QAM       | erros=   1 | BER=0.0024 | recebido: Redes de Computadores: transmiss!o digital com ruido!

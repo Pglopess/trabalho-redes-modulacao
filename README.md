@@ -4,6 +4,10 @@ Trabalho de Redes de Computadores: implementação e avaliação de um sistema d
 
 O código usa apenas Python puro (listas e laços) e o `matplotlib` para os gráficos. A ideia é que cada etapa possa ser lida e explicada linha por linha.
 
+## Vídeo
+
+Link do vídeo de demonstração: _(https://www.youtube.com/watch?v=dCOrgHMtZSo)_
+
 ---
 
 ## 1. Fluxo do sistema
@@ -264,7 +268,3 @@ Com só 424 bits, a BER da demo oscila bastante entre execuções. As conclusõe
 - Sincronismo de portadora e de relógio são considerados perfeitos.
 - Não há código corretor de erros. NRZ, Manchester e AMI são códigos de linha, não códigos de canal no sentido de correção.
 - Python puro é lento. A simulação completa leva de 30 s a 2 min, dependendo da máquina, e chegar a BER de 10⁻⁷ exigiria `MAX_BITS` muito maior.
-
-## 9. Vídeo
-
-Link do vídeo de demonstração: _(adicionar)_

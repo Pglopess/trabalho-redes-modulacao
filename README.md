@@ -2,7 +2,7 @@
 
 Trabalho de Redes de Computadores: implementação e avaliação de um sistema de comunicação digital completo, da mensagem ASCII até a recuperação do texto no receptor, medindo a **taxa de erro de bits (BER)** em função da relação sinal-ruído.
 
-O código usa apenas Python puro (listas e laços) e o `matplotlib` para os gráficos. A ideia é que cada etapa possa ser lida e explicada linha por linha.
+O código usa apenas Python puro (listas e laços) e o `matplotlib` para os gráficos.
 
 ## Vídeo
 
